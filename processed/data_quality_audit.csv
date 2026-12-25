@@ -1,0 +1,14 @@
+Metric,Count
+Raw order rows,340249
+Exact duplicate rows (diagnostic),1133
+Duplicate order ID rows removed,3702
+Duplicate order ID groups,3702
+Rows after deduplication,336547
+Raw UTC timestamp rows,102224
+Test rows after deduplication,900
+Non-test rows after deduplication,335647
+Delivered non-test orders,316981
+Refund rows after deduplication,10005
+Linked refund rows,10005
+Unlinked refund rows,0
+Cancelled non-test rows,8661

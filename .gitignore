@@ -1,0 +1,11 @@
+# Python virtual environments
+.venv/
+.venv_std/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Secrets and environment files
+.env
+.streamlit/secrets.toml

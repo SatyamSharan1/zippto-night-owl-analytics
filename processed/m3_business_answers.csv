@@ -1,0 +1,22 @@
+question,metric,value,unit,notes
+Q1,Cleaned delivered orders across all 16 weeks,316981,orders,
+Q2,1. Bengaluru net GMV,32123771.74,INR,Delivered GMV plus negative linked refund GMV
+Q2,2. Mumbai net GMV,29164027.49,INR,Delivered GMV plus negative linked refund GMV
+Q2,3. Gurugram net GMV,17017372.66,INR,Delivered GMV plus negative linked refund GMV
+Q2,4. Hyderabad net GMV,16815852.52,INR,Delivered GMV plus negative linked refund GMV
+Q3,Night orders as a percentage of all delivered orders,16.89,%,
+Q4,Night average order value,475.08,INR/order,Delivered GMV divided by delivered orders
+Q4,Day average order value,575.3,INR/order,Delivered GMV divided by delivered orders
+Q5,Night on-time delivery rate,80.31,%,23566 on-time deliveries out of 29343 valid deliveries
+Q5,Day on-time delivery rate,66.58,%,96136 on-time deliveries out of 144383 valid deliveries
+Q6,Night contribution margin per order,-24.36,INR/order,"Orders: 29343; fixed store cost: ₹2,060,800.00"
+Q6,Day contribution margin per order,94.88,INR/order,Orders: 144383; fixed store cost: ₹0.00
+Q7,City with the most negative night CM per order,Hyderabad,city,Night CM/order: ₹-54.67
+Q8,Night customer repeat rate,85.72,%,7687 repeat customers out of 8968 customers with night orders
+Q9,Night refunded GMV rate,2.72,%,"Refunded GMV: ₹378,998.28; delivered GMV: ₹13,940,154.26"
+Q9,Day refunded GMV rate,1.81,%,"Refunded GMV: ₹1,503,782.75; delivered GMV: ₹83,063,651.18"
+Q10,Duplicate order rows removed,3702,rows,Duplicate order IDs removed during cleaning
+Q11,Raw rows with UTC timestamps,102224,rows,Legacy POS records stored in UTC
+Q12,free_delivery night orders per assigned user,0.7467,orders/user,15754 night orders / 21098 assigned users
+Q12,control night orders per assigned user,0.6501,orders/user,13589 night orders / 20902 assigned users
+Q12,Free delivery night-order frequency lift,14.85,%,Relative change in night orders per assigned user
